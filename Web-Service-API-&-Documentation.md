@@ -4,14 +4,22 @@
 
 **Description**: Returns all posts marked as public on the server
 ***
-
-
-
-
-
-
 #### URL: http://service/posts/{post_id}
 **Accepted Methods:** GET
 
-**Description**: access to a single post with id = {post_id}
+**Description**: access to a single post with id = {post_id}. 
+***
+#### URL: http://service/author/posts
+**Accepted Methods:** GET
+
+**Description**: Returns all posts that are visible to the currently authenticated user
+***
+
+
+
+
+#### URL: 
+**Accepted Methods:**
+
+**Description**:  
 ***
