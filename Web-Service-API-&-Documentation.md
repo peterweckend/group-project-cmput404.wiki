@@ -10,8 +10,8 @@
 
 
 
-#### URL: 
-**Accepted Methods:**
+#### URL: http://service/posts/{post_id}
+**Accepted Methods:** GET
 
-**Description**: 
+**Description**: access to a single post with id = {post_id}
 ***
