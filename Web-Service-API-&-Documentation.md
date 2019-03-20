@@ -1,8 +1,9 @@
+(Note: no pagination yet!)
 ***
 #### URL: http://service/posts
 **Accepted Methods:** GET
 
-**Description**: Returns all posts marked as public on the server
+**Description**: Returns all posts marked as public on the server. 
 ***
 #### URL: http://service/posts/{post_id}
 **Accepted Methods:** GET
@@ -12,7 +13,7 @@
 #### URL: http://service/author/posts
 **Accepted Methods:** GET
 
-**Description**: Returns all posts that are visible to the currently authenticated user
+**Description**: Returns all posts that are visible to the currently authenticated user.
 ***
 
 
