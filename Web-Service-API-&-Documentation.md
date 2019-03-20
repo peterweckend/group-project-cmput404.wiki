@@ -20,7 +20,11 @@
 
 **Description**:  Returns all posts made by {AUTHOR_ID} visible to the currently authenticated user.
 ***
+#### URL: http://service/author/<authorid>/friends/
+**Accepted Methods:** GET
 
+**Description**:  Returns a list of friends of the author with <authorid>
+*** 
 
 
 
