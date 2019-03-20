@@ -15,6 +15,11 @@
 
 **Description**: Returns all posts that are visible to the currently authenticated user.
 ***
+#### URL: http://service/author/{author_id}/posts
+**Accepted Methods:** GET
+
+**Description**:  Returns all posts made by {AUTHOR_ID} visible to the currently authenticated user.
+***
 
 
 
