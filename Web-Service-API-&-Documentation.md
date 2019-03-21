@@ -4,16 +4,69 @@
 **Accepted Methods:** GET
 
 **Description**: Returns all posts marked as public on the server. 
+
+**Example**:
+```
+[
+    {
+        "id": 2,
+        "title": "comments",
+        "body": "hello",
+        "image_link": null,
+        "privacy_setting": "6",
+        "is_markdown": false,
+        "published": "2019-03-21T06:24:38.405307Z",
+        "author": 1,
+        "shared_author": null
+    },
+    ....
+]
+```
 ***
 #### URL: http://service/posts/{post_id}
 **Accepted Methods:** GET
 
-**Description**: access to a single post with id = {post_id}. 
+**Description**: Returns a single post with id = {post_id}. 
+
+**Example**: 
+```
+[
+    {
+        "id": 2,
+        "title": "comments",
+        "body": "hello",
+        "image_link": null,
+        "privacy_setting": "6",
+        "is_markdown": false,
+        "published": "2019-03-21T06:24:38.405307Z",
+        "author": 1,
+        "shared_author": null
+    }
+]
+```
 ***
 #### URL: http://service/author/posts
 **Accepted Methods:** GET
 
 **Description**: Returns all posts that are visible to the currently authenticated user.
+
+**Example**:
+```
+[
+    {
+        "id": 1,
+        "title": "howdy",
+        "body": "hello",
+        "image_link": null,
+        "privacy_setting": "1",
+        "is_markdown": false,
+        "published": "2019-03-21T06:22:55.054654Z",
+        "author": 1,
+        "shared_author": null
+    },
+    ...
+]
+```
 ***
 #### URL: http://service/author/{author_id}/posts
 **Accepted Methods:** GET
