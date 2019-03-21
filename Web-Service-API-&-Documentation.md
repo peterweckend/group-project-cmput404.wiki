@@ -42,3 +42,10 @@
 
 **Description**:  
 ***
+
+API Information - 
+API Spec: https://raw.githubusercontent.com/peterweckend/group-project-cmput404/master/example-article.json
+Examples of setting up API viewsets: https://www.django-rest-framework.org/api-guide/viewsets/#api-reference
+Router information (the Simple Router table is very helpful): https://www.django-rest-framework.org/api-guide/routers/
+Permissions and Authentication in Routers: https://www.django-rest-framework.org/api-guide/permissions/
+Returning Exceptions In the API: https://www.django-rest-framework.org/api-guide/exceptions/
