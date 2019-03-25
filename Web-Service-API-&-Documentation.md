@@ -96,7 +96,34 @@
 #### URL: http://service/author/{author_id}
 **Accepted Methods:** GET 
 
-**Description**:  Returns information about the provided author. Doesn't return it in the proper format yet.
+**Description**:  Returns information about the provided author in the following format
+```
+{
+    "id": "http://127.0.0.1:8000/author/3/",
+    "host": "127.0.0.1:8000",
+    "displayName": "peterdisplaynam",
+    "url": "http://127.0.0.1:8000/author/3/",
+    "friends": [
+        {
+            "id": "https://127.0.0.1:8000/author/1",
+            "host": "https://127.0.0.1:8000/",
+            "displayName": "peter",
+            "url": "https://127.0.0.1:8000/author/1"
+        },
+        {
+            "id": "https://127.0.0.1:8000/author/2",
+            "host": "https://127.0.0.1:8000/",
+            "displayName": "peter2",
+            "url": "https://127.0.0.1:8000/author/2"
+        }
+    ],
+    "github": "peter.github.com",
+    "firstName": "Firstname",
+    "lastName": "Lastname",
+    "email": "peter@peter.peter",
+    "bio": "this is my bio"
+}
+```
 ***
 
 
