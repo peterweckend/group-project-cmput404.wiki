@@ -126,6 +126,18 @@
 ```
 ***
 
+#### URL: http://service/author/{author_id}/friends/{author_id2}
+**Accepted Methods:** GET
+
+**Description**:  returns information about the friendship between two authors and will say if they are friends or not
+{
+    "friends": true,
+    "query": "friends",
+    "authors": [
+        "https://127.0.0.1:8000/author/1",
+        "https://127.0.0.1:8000/author/2"
+    ]
+}
 
 #### URL: 
 **Accepted Methods:**
