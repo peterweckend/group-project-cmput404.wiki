@@ -133,7 +133,7 @@
 
 ```
 
-[
+
 {
     "friends": true,
     "query": "friends",
@@ -142,7 +142,7 @@
         "https://127.0.0.1:8000/author/2"
     ]
 }
-]
+
 ```
 
 #### URL: 
