@@ -89,9 +89,9 @@
 ```
 ***
 #### URL: http://service/posts/{post_id}/comments
-**Accepted Methods:** GET
+**Accepted Methods:** GET, POST
 
-**Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised.
+**Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised. Post is still being worked on.
 *** 
 #### URL: http://service/author/{author_id}
 **Accepted Methods:** GET 
