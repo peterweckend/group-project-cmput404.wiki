@@ -74,17 +74,18 @@
 **Description**:  Returns all posts made by {AUTHOR_ID} visible to the currently authenticated user.
 ***
 #### URL: http://service/author/{author_id}/friends/
-**Accepted Methods:** Not yet implemented
+**Accepted Methods:** GET
 
 **Description**:  Returns a list of friends of the author with id {author_id} in the following format -
 ```
 {
-    "query":"friends",
-    # Array of Author UUIDs
-    "authors":[
-	"http://host3/author/de305d54-75b4-431b-adb2-eb6b9e546013",
-	"http://host2/author/ae345d54-75b4-431b-adb2-fb6b9e547891"
-    ]}
+    "query": "friends",
+    "author": "1",
+    "authors": [
+        "https://127.0.0.1:8000/author/2",
+        "https://127.0.0.1:8000/author/3"
+    ]
+}
 ```
 ***
 #### URL: http://service/posts/{post_id}/comments
