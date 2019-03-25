@@ -92,7 +92,11 @@
 
 **Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised.
 *** 
+#### URL: http://service/author/{author_id}
+**Accepted Methods:** GET 
 
+**Description**:  Returns information about the provided author. Doesn't return it in the proper format yet.
+***
 
 
 #### URL: 
