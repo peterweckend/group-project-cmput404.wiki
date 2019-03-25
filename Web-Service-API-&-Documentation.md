@@ -130,7 +130,9 @@
 **Accepted Methods:** GET
 
 **Description**:  returns information about the friendship between two authors and will say if they are friends or not
-'''
+
+```
+
 [
 {
     "friends": true,
@@ -141,7 +143,7 @@
     ]
 }
 ]
-'''
+```
 
 #### URL: 
 **Accepted Methods:**
