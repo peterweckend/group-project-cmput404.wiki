@@ -48,7 +48,7 @@
 #### URL: http://service/author/posts
 **Accepted Methods:** GET
 
-**Description**: Returns all posts that are visible to the currently authenticated user. Doesn't return it in the proper format yet.
+**Description**: Returns all posts that are visible to the currently authenticated user.
 
 **Example**:
 ```
