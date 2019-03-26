@@ -102,6 +102,76 @@
 ```
 {
     "query": "comments",
+    "count": 5,
+    "size": 50,
+    "next": null,
+    "previous": null,
+    "comments": [
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/1",
+                "host": "127.0.0.1:8000",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/1"
+            },
+            "comment": "comment 1",
+            "contentType": "text/plain",
+            "published": "2019-03-25T21:56:49+00:00",
+            "id": 1
+        },
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/1",
+                "host": "127.0.0.1:8000",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/1"
+            },
+            "comment": "2",
+            "contentType": "text/plain",
+            "published": "2019-03-26T06:08:39.155452+00:00",
+            "id": 2
+        },
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/1",
+                "host": "127.0.0.1:8000",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/1"
+            },
+            "comment": "3",
+            "contentType": "text/plain",
+            "published": "2019-03-26T06:08:43.082358+00:00",
+            "id": 3
+        },
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/1",
+                "host": "127.0.0.1:8000",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/1"
+            },
+            "comment": "comment 4",
+            "contentType": "text/plain",
+            "published": "2019-03-26T22:29:43.907136+00:00",
+            "id": 5
+        },
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/1",
+                "host": "127.0.0.1:8000",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/1"
+            },
+            "comment": "comment 5",
+            "contentType": "text/plain",
+            "published": "2019-03-26T22:42:35.809824+00:00",
+            "id": 6
+        }
+    ]
+}
+```
+{
+    "query": "comments",
     "comments": [
         {
             "author": {
