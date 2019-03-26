@@ -52,20 +52,27 @@
 
 **Example**:
 ```
-[
-    {
-        "id": 1,
-        "title": "howdy",
-        "body": "hello",
-        "image_link": null,
-        "privacy_setting": "1",
-        "is_markdown": false,
-        "published": "2019-03-21T06:22:55.054654Z",
-        "author": 1,
-        "shared_author": null
-    },
-    ...
-]
+{
+    "query": "posts",
+    "count": 3,
+    "size": 1,
+    "next": null,
+    "previous": "http://127.0.0.1:8000/author/1/posts/?page=2",
+    "posts": [
+        {
+            "id": 3,
+            "title": "calvin",
+            "description": "",
+            "body": "",
+            "image_link": null,
+            "privacy_setting": "6",
+            "is_markdown": false,
+            "published": "2019-03-25T23:10:03.046133Z",
+            "author": 1,
+            "shared_author": null
+        }
+    ]
+}
 ```
 ***
 #### URL: http://service/author/{author_id}/posts
