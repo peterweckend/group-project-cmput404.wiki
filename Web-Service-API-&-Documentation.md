@@ -98,7 +98,51 @@
 #### URL: http://service/posts/{post_id}/comments
 **Accepted Methods:** GET, POST
 
-**Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised. Post is still being worked on.
+**Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised. Post is still being worked on. GET returns information in the following format
+```
+{
+    "query": "comments",
+    "comments": [
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/3",
+                "host": "127.0.0.1:8000",
+                "displayName": "peterdisplaynam",
+                "url": "http://127.0.0.1:8000/author/3"
+            },
+            "comment": "this is the first comment",
+            "contentType": "text/plain",
+            "published": "2019-03-25T23:35:19+00:00",
+            "id": 1
+        },
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/3",
+                "host": "127.0.0.1:8000",
+                "displayName": "peterdisplaynam",
+                "url": "http://127.0.0.1:8000/author/3"
+            },
+            "comment": "this is the second comment",
+            "contentType": "text/plain",
+            "published": "2019-03-25T23:35:28+00:00",
+            "id": 2
+        },
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/1",
+                "host": "127.0.0.1:8000",
+                "displayName": "peter",
+                "url": "http://127.0.0.1:8000/author/1"
+            },
+            "comment": "hi this is a third comment",
+            "contentType": "text/plain",
+            "published": "2019-03-25T23:35:39+00:00",
+            "id": 3
+        }
+    ]
+}
+```
+
 *** 
 #### URL: http://service/author/{author_id}
 **Accepted Methods:** GET 
