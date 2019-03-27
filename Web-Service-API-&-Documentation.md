@@ -54,22 +54,28 @@
 ```
 {
     "query": "posts",
-    "count": 3,
+    "count": 4,
     "size": 1,
-    "next": null,
-    "previous": "http://127.0.0.1:8000/author/1/posts/?page=2",
+    "next": "http://127.0.0.1:8000/author/1/posts/?page=2",
+    "previous": null,
     "posts": [
         {
-            "id": 3,
-            "title": "calvin",
+            "title": "everyone can see this",
+            "source": "TODO, what should this be?",
+            "origin": "TODO, this should be the post url",
             "description": "",
-            "body": "",
-            "image_link": null,
-            "privacy_setting": "6",
-            "is_markdown": false,
-            "published": "2019-03-25T23:10:03.046133Z",
-            "author": 1,
-            "shared_author": null
+            "contentType": "text/plain",
+            "content": "body",
+            "author": {
+                "id": "http://127.0.0.1:8000/author/1",
+                "host": "127.0.0.1:8000",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/1"
+            },
+            "comments": [],
+            "published": "2019-03-25T20:54:40.822030+00:00",
+            "id": 1,
+            "visibility": "..."
         }
     ]
 }
