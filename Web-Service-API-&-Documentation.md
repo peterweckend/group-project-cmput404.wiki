@@ -54,15 +54,15 @@
 ```
 {
     "query": "posts",
-    "count": 4,
+    "count": 3,
     "size": 1,
-    "next": "http://127.0.0.1:8000/author/1/posts/?page=2",
+    "next": "http://127.0.0.1:8000/posts/?page=2&size=1",
     "previous": null,
     "posts": [
         {
             "title": "everyone can see this",
-            "source": "TODO, what should this be?",
-            "origin": "TODO, this should be the post url",
+            "source": "http://127.0.0.1:8000/posts/1",
+            "origin": "http://127.0.0.1:8000/posts/1",
             "description": "",
             "contentType": "text/plain",
             "content": "body",
@@ -72,7 +72,68 @@
                 "displayName": "a",
                 "url": "http://127.0.0.1:8000/author/1"
             },
-            "comments": [],
+            "comments": [
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/1",
+                        "host": "127.0.0.1:8000",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/1"
+                    },
+                    "comment": "comment 1",
+                    "contentType": "text/plain",
+                    "published": "2019-03-25T21:56:49+00:00",
+                    "id": 1
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/1",
+                        "host": "127.0.0.1:8000",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/1"
+                    },
+                    "comment": "2",
+                    "contentType": "text/plain",
+                    "published": "2019-03-26T06:08:39.155452+00:00",
+                    "id": 2
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/1",
+                        "host": "127.0.0.1:8000",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/1"
+                    },
+                    "comment": "3",
+                    "contentType": "text/plain",
+                    "published": "2019-03-26T06:08:43.082358+00:00",
+                    "id": 3
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/1",
+                        "host": "127.0.0.1:8000",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/1"
+                    },
+                    "comment": "comment 4",
+                    "contentType": "text/plain",
+                    "published": "2019-03-26T22:29:43.907136+00:00",
+                    "id": 5
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/1",
+                        "host": "127.0.0.1:8000",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/1"
+                    },
+                    "comment": "comment 5",
+                    "contentType": "text/plain",
+                    "published": "2019-03-26T22:42:35.809824+00:00",
+                    "id": 6
+                }
+            ],
             "published": "2019-03-25T20:54:40.822030+00:00",
             "id": 1,
             "visibility": "..."
