@@ -1,4 +1,4 @@
-(Note: no pagination yet!)
+
 ***
 #### URL: http://service/posts
 **Accepted Methods:** GET
