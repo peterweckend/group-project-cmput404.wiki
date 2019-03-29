@@ -516,15 +516,39 @@ friend response example here
 ```
 POST expects:
 ```
-comment post request here
+{
+	"query":"addComment",
+		"post":"http://127.0.0.1:8000/posts/1f6a4229-6c5f-4604-8414-1932646014c3",
+		"comment":{
+		    "author":{
+	                   "id":"http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838,
+			   "host":"http://127.0.0.1:8000/",
+			   "displayName":"a",
+	                   "url":"http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+			   "github": ""
+		   },
+		   "comment":"this is a comment",
+		   "contentType":"text/markdown",
+		   "published":"2019-03-28T20:55:56.900401+00:00",
+		   "id":"35d56743-5b81-4253-85c9-c0f1eaba2b3c"
+	}
+}
 ```
 and returns this on success
 ```
-comment added successful response here
+{
+	"query": "addComment",
+        "success":true,
+        "message":"Comment Added"
+}
 ```
 and returns this on fail
 ```
-comment added fail response here
+{
+	"query": "addComment",
+        "success":true,
+        "message":"Comment not allowed"
+}
 ```
 *** 
 #### URL: http://service/author/{author_id}
