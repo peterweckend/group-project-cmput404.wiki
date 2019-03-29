@@ -6,7 +6,7 @@ Currently, we allow connectivity with Group 1.
 
 We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. 
 
-URLs of the format `http://service/author/*` require basic authentication.
+URLs of the format `http://service/author/*` require basic authentication currently.
 
 For example, group 1 provided us with the username "https://connectifyapp.herokuapp.com/" and the password "1". So in our database we have an entry for the host https://social.hydrated.app/api with the previously mentioned username and password. 
 
