@@ -6,9 +6,11 @@ Currently, we allow connectivity with Group 1.
 
 We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. 
 
+URLs of the format `http://service/author/*` require basic authentication.
+
 For example, group 1 provided us with the username "https://connectifyapp.herokuapp.com/" and the password "1". So in our database we have an entry for the host https://social.hydrated.app/api with the previously mentioned username and password. 
 
-We have given credential information to group 1 as well (username: "group1", password "group1"). URLs of the format http://service/author/* require basic authentication. Group 1 needs to send group1/group1 as basic auth in their requests to us that require authentication.
+We have given credential information to group 1 as well (username: "group1", password "group1"). Group 1 needs to send group1/group1 as basic auth in their requests to us that require authentication.
 
 This means when other servers want to access our API, we would create a username/password for them to use as well. This also means when we want to disallow API access we would simply deactivate their special permissions account in our database.
 
