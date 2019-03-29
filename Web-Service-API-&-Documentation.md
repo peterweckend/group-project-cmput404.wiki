@@ -260,9 +260,13 @@ POST expects:
 ```
 comment post request here
 ```
-and returns this
+and returns this on success
 ```
 comment added successful response here
+```
+and returns this on fail
+```
+comment added fail response here
 ```
 *** 
 #### URL: http://service/author/{author_id}
