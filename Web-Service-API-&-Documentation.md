@@ -153,6 +153,7 @@
         }
     ]
 }
+```
 ***
 #### URL: http://service/posts/{post_id}
 **Accepted Methods:** GET
