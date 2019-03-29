@@ -44,6 +44,16 @@
     }
 ]
 ```
+#### URL: http://service/posts/{post_id}/comments
+**Accepted Methods:** GET
+
+**Description**: Returns a single post's comment data. Supports pagination.
+
+**Example**: 
+'''
+example here
+'''
+
 ***
 #### URL: http://service/author/posts
 **Accepted Methods:** GET
