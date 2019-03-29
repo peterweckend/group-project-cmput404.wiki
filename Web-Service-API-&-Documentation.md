@@ -518,7 +518,7 @@ POST expects:
 ```
 {
 	"query":"addComment",
-		"post":"http://127.0.0.1:8000/posts/1f6a4229-6c5f-4604-8414-1932646014c3",
+		"post":"http://127.0.0.1:8000/posts/4173e290-7541-4db1-9625-d895ce722720",
 		"comment":{
 		    "author":{
 	                   "id":"http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838,
