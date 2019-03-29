@@ -316,11 +316,13 @@ comment added successful response here
 
 ```
 
-#### URL: 
-**Accepted Methods:**
+#### URL: http://service/friendrequest
+**Accepted Methods:** POST
 
-**Description**:  
-
+**Description**: Receives a friend request and adds a relationship between the sender's ID and the receiver's ID
+```
+friend request example here
+```
 ***
 
 ### API Information 
