@@ -1,22 +1,31 @@
 ## General Information
 
-#### Server Connectivity Information 
+### Server Connectivity Information 
 
-We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. For example, group 1 provided us with the username "https://connectifyapp.herokuapp.com/" and the password "1". So in our database we have an entry for the host https://social.hydrated.app/api with the previously mentioned username and password. 
+Currently, we allow connectivity with Group 1.
 
-For our local group, we use local/local. These are used for internal API purposes.
+We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. 
+
+For example, group 1 provided us with the username "https://connectifyapp.herokuapp.com/" and the password "1". So in our database we have an entry for the host https://social.hydrated.app/api with the previously mentioned username and password. 
 
 We have given credential information to group 1 as well (username: "group1", password "group1"). URLs of the format http://service/author/* require basic authentication. Group 1 needs to send group1/group1 as basic auth in their requests to us that require authentication.
 
-#### X-User Header
-We use/expect a custom X-User header with an author API URL (ex: X-User : "https://connectifyapp.herokuapp.com/author/e756d5bb-f7a6-4ae9-97f2-12693f6e9e4d") in requests we send and accept in our API.
+### X-User Header
+**Important**: We use/expect a custom X-User header with an author API URL (ex: "X-User" : "https://connectifyapp.herokuapp.com/author/e756d5bb-f7a6-4ae9-97f2-12693f6e9e4d") in requests we send and accept in our API.
+
+We use the value of this custom header on queries that require information about the querying author. For example, `http://service/author/posts` returns posts visible to the authenticated author. Groups sending requests to this endpoint should use the X-User and basic authentication using the username/password given to them by us. When receiving this query, we check for the X-User header, fetch the author information, and return the appropriate results. As a last ditch backup, if an X-User header is not provided, we will use the provided username/password in the request's basic authentication and will return posts visible to the author whose username was provided. 
+
+Group 1 uses this X-User convention as well.
+
+### Misc. Notes
+Currently, for remote server posts, our home feed page fetches and displays a limit of 25 posts per remote server currently. There is no limitation on local posts displayed and fetched by our home feed page. 
 
 ## API Documentation
 ***
 #### URL: http://service/posts
 **Accepted Methods:** GET
 
-**Description**: Returns all posts marked as public on the server. Doesn't return it in the proper format yet.
+**Description**: Returns all posts marked as public on the server.
 
 **Example**:
 ```
@@ -171,7 +180,7 @@ We use/expect a custom X-User header with an author API URL (ex: X-User : "https
 #### URL: http://service/posts/{post_id}
 **Accepted Methods:** GET
 
-**Description**: Returns a single post with id = {post_id}. Doesn't return it in the proper format yet.
+**Description**: Returns a single post with id = {post_id}.
 
 **Example**: 
 ```
@@ -227,7 +236,7 @@ We use/expect a custom X-User header with an author API URL (ex: X-User : "https
 #### URL: http://service/posts/{post_id}/comments
 **Accepted Methods:** GET
 
-**Description**: Returns a single post's comment data. Supports pagination.
+**Description**: Returns a single post's comment data.
 
 **Example**: 
 ```
@@ -447,9 +456,6 @@ We use/expect a custom X-User header with an author API URL (ex: X-User : "https
 }
 ```
 Post accepts a list of user ID's and returns the list with non-friends removed
-```
-friend response example here
-```
 
 ***
 #### URL: http://service/posts/{post_id}/comments
@@ -619,9 +625,7 @@ and returns this on fail
 **Accepted Methods:** POST
 
 **Description**: Receives a friend request and adds a relationship between the sender's ID and the receiver's ID
-```
-friend request example here
-```
+
 ***
 
 ### API Information 
