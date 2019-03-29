@@ -22,6 +22,8 @@ Group 1 uses this X-User convention as well.
 ### Misc. Notes
 Currently, for remote server posts, our home feed page fetches and displays a limit of 25 posts per remote server currently. There is no limitation on local posts displayed and fetched by our home feed page. 
 
+Aside from the above notes, we have not deviated from the provided API spec in our implementations of the endpoints.
+
 ## API Documentation
 ***
 #### URL: http://service/posts
