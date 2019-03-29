@@ -191,53 +191,44 @@ Aside from the above notes, we have not deviated from the provided API spec in o
 **Example**: 
 ```
 {
-    "title": "everyone can see this",
-    "source": "http://127.0.0.1:8000/posts/1f6a4229-6c5f-4604-8414-1932646014c3",
-    "origin": "/posts/1f6a4229-6c5f-4604-8414-1932646014c3",
-    "description": "",
-    "contentType": "text/plain",
-    "content": "fasfsafsaf",
-    "author": {
-        "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
-        "host": "http://127.0.0.1:8000/",
-        "displayName": "a",
-        "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
-        "github": ""
-    },
-    "categories": [],
-    "comments": [
-        {
-            "author": {
-                "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
-                "host": "http://127.0.0.1:8000/",
-                "displayName": "a",
-                "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
-                "github": ""
-            },
-            "comment": "your comment now",
-            "contentType": "text/plain",
-            "published": "2019-03-28T23:46:55.719756+00:00",
-            "id": "551509dc-ed26-4b31-a250-7dc99c9af00d"
+    "query": "getPost",
+    "posts": {
+        "title": "Melee HD Announced",
+        "source": "http://connectifyapp.herokuapp.com/posts/1afcabb7-4a54-4eb8-87e8-f474d15996de",
+        "origin": "https://social.hydrated.app/api/posts/1afcabb7-4a54-4eb8-87e8-f474d15996de",
+        "description": "jk",
+        "contentType": "text/plain",
+        "content": "Just kidding, RIP Melee\r\nSent from social hydrated btw\r\n\r\nheres the link:  https://social.hydrated.app/Post/1afcabb7-4a54-4eb8-87e8-f474d15996de/",
+        "author": {
+            "id": "https://connectifyapp.herokuapp.com/author/8074379f-9088-49b1-8b28-c1724ed83bb5",
+            "host": "https://connectifyapp.herokuapp.com/",
+            "displayName": "bhlewka",
+            "url": "https://connectifyapp.herokuapp.com/author/8074379f-9088-49b1-8b28-c1724ed83bb5",
+            "github": "https://github.com/bhlewka"
         },
-        {
-            "author": {
-                "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
-                "host": "http://127.0.0.1:8000/",
-                "displayName": "a",
-                "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
-                "github": ""
-            },
-            "comment": "my comment now",
-            "contentType": "text/plain",
-            "published": "2019-03-28T23:46:45.649884+00:00",
-            "id": "6d168337-8a07-4e83-93ec-e31d6e7a2bad"
-        }
-    ],
-    "published": "2019-03-28T04:27:20.829429+00:00",
-    "id": "1f6a4229-6c5f-4604-8414-1932646014c3",
-    "visibility": "PUBLIC",
-    "visibleTo": [],
-    "unlisted": false
+        "categories": [],
+        "comments": [
+            {
+                "author": {
+                    "id": "https://connectifyapp.herokuapp.com/author/8074379f-9088-49b1-8b28-c1724ed83bb5",
+                    "host": "https://connectifyapp.herokuapp.com/",
+                    "displayName": "bhlewka",
+                    "url": "https://connectifyapp.herokuapp.com/author/8074379f-9088-49b1-8b28-c1724ed83bb5",
+                    "github": "https://github.com/bhlewka"
+                },
+                "comment": "btw smash ultimate is not good",
+                "contentType": "text/plain",
+                "published": "2019-03-29T21:10:29.758452+00:00",
+                "id": "a71f4e42-0529-4cbf-a2c6-87546a411a1d"
+            }
+        ],
+        "published": "2019-03-29T21:10:28+00:00",
+        "id": "1afcabb7-4a54-4eb8-87e8-f474d15996de",
+        "visibility": "PUBLIC",
+        "visibleTo": [],
+        "unlisted": false
+    }
+}
 ```
 #### URL: http://service/posts/{post_id}/comments
 **Accepted Methods:** GET
