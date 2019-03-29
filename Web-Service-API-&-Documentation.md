@@ -50,9 +50,9 @@
 **Description**: Returns a single post's comment data. Supports pagination.
 
 **Example**: 
-'''
+```
 example here
-'''
+```
 
 ***
 #### URL: http://service/author/posts
@@ -155,12 +155,16 @@ example here
 #### URL: http://service/author/{author_id}/posts
 **Accepted Methods:** GET
 
-**Description**:  Returns all posts made by {AUTHOR_ID} visible to the currently authenticated user. Doesn't return it in the proper format yet.
+**Description**:  Returns all posts made by {AUTHOR_ID} visible to the currently authenticated user.
+```
+example here
+```
+
 ***
 #### URL: http://service/author/{author_id}/friends/
-**Accepted Methods:** GET
+**Accepted Methods:** GET, POST
 
-**Description**:  Returns a list of friends of the author with id {author_id} in the following format -
+**Description**: GET Returns a list of friends of the author with id {author_id} in the following format -
 ```
 {
     "query": "friends",
@@ -171,11 +175,16 @@ example here
     ]
 }
 ```
+Post accepts a list of user ID's and returns the list with non-friends removed
+```
+friend response example here
+```
+
 ***
 #### URL: http://service/posts/{post_id}/comments
 **Accepted Methods:** GET, POST
 
-**Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised. Post is still being worked on. GET returns information in the following format
+**Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised. GET returns information in the following format
 ```
 {
     "query": "comments",
@@ -247,6 +256,14 @@ example here
     ]
 }
 ```
+POST expects:
+```
+comment post request here
+```
+and returns this
+```
+comment added successful response here
+```
 *** 
 #### URL: http://service/author/{author_id}
 **Accepted Methods:** GET 
@@ -288,7 +305,6 @@ example here
 
 ```
 
-
 {
     "friends": true,
     "query": "friends",
@@ -304,6 +320,7 @@ example here
 **Accepted Methods:**
 
 **Description**:  
+
 ***
 
 ### API Information 
