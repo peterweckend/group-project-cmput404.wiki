@@ -218,7 +218,41 @@
 
 **Example**: 
 ```
-example here
+{
+    "query": "comments",
+    "count": 2,
+    "size": 50,
+    "next": null,
+    "previous": null,
+    "comments": [
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                "github": ""
+            },
+            "comment": "your comment now",
+            "contentType": "text/plain",
+            "published": "2019-03-28T23:46:55.719756+00:00",
+            "id": "551509dc-ed26-4b31-a250-7dc99c9af00d"
+        },
+        {
+            "author": {
+                "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                "github": ""
+            },
+            "comment": "my comment now",
+            "contentType": "text/plain",
+            "published": "2019-03-28T23:46:45.649884+00:00",
+            "id": "6d168337-8a07-4e83-93ec-e31d6e7a2bad"
+        }
+    ]
+}
 ```
 
 ***
