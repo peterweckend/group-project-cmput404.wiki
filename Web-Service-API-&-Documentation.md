@@ -1,10 +1,12 @@
 ## General Information
 
 #### Server Connectivity Information 
-URLs of the format http://service/author/* require basic authentication. 
 
 We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. For example, group 1 provided us with the username "https://connectifyapp.herokuapp.com/" and the password "1". So in our database we have an entry for the host https://social.hydrated.app/api with the previously mentioned username and password. 
+
 For our local group, we use local/local. These are used for internal API purposes.
+
+We have given credential information to group 1 as well (username: "group1", password "group1"). URLs of the format http://service/author/* require basic authentication. Group 1 needs to send group1/group1 as basic auth in their requests to us that require authentication.
 
 #### X-User Header
 We use/expect a custom X-User header with an author API URL (ex: X-User : "https://connectifyapp.herokuapp.com/author/e756d5bb-f7a6-4ae9-97f2-12693f6e9e4d") in requests we send and accept in our API.
