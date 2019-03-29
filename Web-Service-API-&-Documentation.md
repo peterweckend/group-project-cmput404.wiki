@@ -7,21 +7,152 @@
 
 **Example**:
 ```
-[
-    {
-        "id": 2,
-        "title": "comments",
-        "body": "hello",
-        "image_link": null,
-        "privacy_setting": "6",
-        "is_markdown": false,
-        "published": "2019-03-21T06:24:38.405307Z",
-        "author": 1,
-        "shared_author": null
-    },
-    ....
-]
-```
+{
+    "query": "posts",
+    "count": 2,
+    "size": 50,
+    "next": null,
+    "previous": null,
+    "posts": [
+        {
+            "title": "everyone still can see this ",
+            "source": "http://127.0.0.1:8000/posts/4173e290-7541-4db1-9625-d895ce722720",
+            "origin": "/posts/4173e290-7541-4db1-9625-d895ce722720",
+            "description": "",
+            "contentType": "text/plain",
+            "content": "fsafsafregr",
+            "author": {
+                "id": "http://127.0.0.1:8000/author/ea121d8e-aec3-4e80-a6ed-0c02011bde30",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "b",
+                "url": "http://127.0.0.1:8000/author/ea121d8e-aec3-4e80-a6ed-0c02011bde30",
+                "github": ""
+            },
+            "categories": [],
+            "comments": [
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/ea121d8e-aec3-4e80-a6ed-0c02011bde30",
+                        "host": "http://127.0.0.1:8000/",
+                        "displayName": "b",
+                        "url": "http://127.0.0.1:8000/author/ea121d8e-aec3-4e80-a6ed-0c02011bde30",
+                        "github": ""
+                    },
+                    "comment": "6th comment",
+                    "contentType": "text/plain",
+                    "published": "2019-03-29T02:16:42.678733+00:00",
+                    "id": "2e4fdad4-4181-458d-8f96-3328d727b01b"
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "host": "http://127.0.0.1:8000/",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "github": ""
+                    },
+                    "comment": "comment 3",
+                    "contentType": "text/plain",
+                    "published": "2019-03-28T20:55:56.900401+00:00",
+                    "id": "35d56743-5b81-4253-85c9-c0f1eaba2b3c"
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "host": "http://127.0.0.1:8000/",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "github": ""
+                    },
+                    "comment": "comment 3",
+                    "contentType": "text/plain",
+                    "published": "2019-03-28T20:55:53.598326+00:00",
+                    "id": "16edd269-76ee-4d5b-aa21-331bcbf2ca90"
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "host": "http://127.0.0.1:8000/",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "github": ""
+                    },
+                    "comment": "comment 3",
+                    "contentType": "text/plain",
+                    "published": "2019-03-28T20:55:50.835290+00:00",
+                    "id": "5882ca8a-049b-4d5f-b20b-e2b5baa3d2fc"
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "host": "http://127.0.0.1:8000/",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "github": ""
+                    },
+                    "comment": "comment \r\n2",
+                    "contentType": "text/plain",
+                    "published": "2019-03-28T20:55:45.735593+00:00",
+                    "id": "1226ea1f-6f5d-4ac6-9591-5b758dd8a9ad"
+                }
+            ],
+            "published": "2019-03-28T04:54:25.219764+00:00",
+            "id": "4173e290-7541-4db1-9625-d895ce722720",
+            "visibility": "PUBLIC",
+            "visibleTo": [],
+            "unlisted": false
+        },
+        {
+            "title": "everyone can see this",
+            "source": "http://127.0.0.1:8000/posts/1f6a4229-6c5f-4604-8414-1932646014c3",
+            "origin": "/posts/1f6a4229-6c5f-4604-8414-1932646014c3",
+            "description": "",
+            "contentType": "text/plain",
+            "content": "fasfsafsaf",
+            "author": {
+                "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "a",
+                "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                "github": ""
+            },
+            "categories": [],
+            "comments": [
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "host": "http://127.0.0.1:8000/",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "github": ""
+                    },
+                    "comment": "your comment now",
+                    "contentType": "text/plain",
+                    "published": "2019-03-28T23:46:55.719756+00:00",
+                    "id": "551509dc-ed26-4b31-a250-7dc99c9af00d"
+                },
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "host": "http://127.0.0.1:8000/",
+                        "displayName": "a",
+                        "url": "http://127.0.0.1:8000/author/a27c5826-e80a-41d3-be53-82887138b838",
+                        "github": ""
+                    },
+                    "comment": "my comment now",
+                    "contentType": "text/plain",
+                    "published": "2019-03-28T23:46:45.649884+00:00",
+                    "id": "6d168337-8a07-4e83-93ec-e31d6e7a2bad"
+                }
+            ],
+            "published": "2019-03-28T04:27:20.829429+00:00",
+            "id": "1f6a4229-6c5f-4604-8414-1932646014c3",
+            "visibility": "PUBLIC",
+            "visibleTo": [],
+            "unlisted": false
+        }
+    ]
+}
 ***
 #### URL: http://service/posts/{post_id}
 **Accepted Methods:** GET
