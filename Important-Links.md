@@ -7,7 +7,7 @@ Heroku: https://dashboard.heroku.com/apps/connectifyapp
 ### Host | Username | Password
 * https://connectifyapp.herokuapp.com  |  local  |  local
 * https://frandzone.herokuapp.com  |  cmput404team8  |  qwertypoiu
-* https://social.hydrated.app/api  |  https://connectifyapp.herokuapp.com  |  1
+* https://social.hydrated.app/api  |  https://connectifyapp.herokuapp.com/  |  1
 
 ## Create the following new users:
 username group1, password group1
