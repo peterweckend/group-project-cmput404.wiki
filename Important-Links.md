@@ -2,11 +2,12 @@ Travis: https://travis-ci.com/peterweckend/group-project-cmput404
 
 Heroku: https://dashboard.heroku.com/apps/connectifyapp
 
-# Add the following server objects:
-## Host | Username | Password
-* https://connectifyapp.herokuapp.com	local	local
-* https://frandzone.herokuapp.com cmput404team8 qwertypoiu
-* https://social.hydrated.app/api	connect	1
+# Setting up after a database reset:
+## Add the following server objects:
+### Host | Username | Password
+* https://connectifyapp.herokuapp.com  |  local  |  local
+* https://frandzone.herokuapp.com  |  cmput404team8  |  qwertypoiu
+* https://social.hydrated.app/api  |  https://connectifyapp.herokuapp.com  |  1
 
 ## Create the following new users:
 username group1, password group1
