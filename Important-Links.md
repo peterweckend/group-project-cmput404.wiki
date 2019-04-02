@@ -2,6 +2,9 @@ Travis: https://travis-ci.com/peterweckend/group-project-cmput404
 
 Heroku: https://dashboard.heroku.com/apps/connectifyapp
 ***
+## Create the heroku admin:
+heroku run python backend/project404_t8/manage.py createsuperuser -a connectifyapp
+
 # Setting up after a database reset:
 ## Add the following server objects:
 ### Host | Username | Password
@@ -9,13 +12,11 @@ Heroku: https://dashboard.heroku.com/apps/connectifyapp
 * https://frandzone.herokuapp.com  |  cmput404team8  |  qwertypoiu
 * https://social.hydrated.app/api  |  https://connectifyapp.herokuapp.com/  |  1
 
-## Create the following new users:
+## Create the following new users from the sign up page:
 username group1, password group1
 
 username group9, password group9
 
-## Create the heroku admin:
-heroku run python backend/project404_t8/manage.py createsuperuser -a connectifyapp
 
 ***
 ***
