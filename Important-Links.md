@@ -1,7 +1,7 @@
 Travis: https://travis-ci.com/peterweckend/group-project-cmput404
 
 Heroku: https://dashboard.heroku.com/apps/connectifyapp
-
+***
 # Setting up after a database reset:
 ## Add the following server objects:
 ### Host | Username | Password
@@ -18,7 +18,8 @@ username group9, password group9
 heroku run python backend/project404_t8/manage.py createsuperuser -a connectifyapp
 
 ***
-
+***
+***
 
 
 
