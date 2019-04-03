@@ -5,7 +5,7 @@
 - This way if we show off unfriending the posts should disappear 
 
 # UI Stuff
-- Create an account
+- Create an account (make sure to fill out all fields)
     - Have someone authenticate/approve the account
 
 - Login, view a list of public posts
@@ -15,6 +15,7 @@
 - Maybe make sure some of the foreign posts have comments
 
 - Comment on a post
+
 - Edit profile
     - if view profile has more details could potentially show it, could still show it being empty too
 
@@ -28,15 +29,17 @@
     - **optional:** send a friend request to personal account on social.hydrated to prove it works
 
 - Login to the friend requested account
+    - Show that the earlier created friends only post is not visible
     - Go to friends and see the current friend request
     - Try to click the buttons lol
     - send the friend request back with username
     - Note the new post that is now visible, as it was not visible before
     - Note how the friend is now visible on the my friends page
-    - Delete the friend maybe if possible
+    - Delete the friend
+    - Show that the earlier created friends only post is not visible again
 
 # Boring API stuff we need to flex
-- Show off API endpoints in the browser
+- Show off API endpoints in the browser (note: We can't use browser to show off API since we need X-User header and auth. Postman would be way better to use since we can prepare the api requests ahead of time. I could plug my laptop into the HDMI?)
     - Show off how they support pagination, pages and sizes
 
 - Show how the API is not accessible when not authenticated
