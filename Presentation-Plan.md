@@ -7,6 +7,7 @@
 - Edit profile
     - if view profile has more details could potentially show it, could still show it being empty too
 - Create a post
-    - Fill in all the fields, select "all friends", upload an image
+    - Fill in fields, select "all friends", upload an image
+- Note the post now on the homepage, as well as profile page
 
 
