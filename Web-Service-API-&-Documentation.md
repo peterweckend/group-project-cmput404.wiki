@@ -611,8 +611,8 @@ and returns this on fail
     "friends": true,
     "query": "friends",
     "authors": [
-        "https://127.0.0.1:8000/author/1",
-        "https://127.0.0.1:8000/author/2"
+        "https://connectifyapp.herokuapp.com/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+        "https://connectifyapp.herokuapp.com/author/gf305d54-75b4-431b-adb2-eb6b9e546069"
     ]
 }
 
