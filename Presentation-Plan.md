@@ -1,3 +1,6 @@
+# UI Stuff
+## UI Stuff
+### UI Stuff
 - Create an account
     - Have someone authenticate/approve the account
 - Login, view a list of public posts
