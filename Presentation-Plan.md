@@ -53,8 +53,6 @@
     - Try to click the buttons lol
     - Note the new post that is now visible, as it was not visible before
     - Note how the friend is now visible on the my friends page
-    - Delete the friend
-    - Show that the earlier created friends only post is not visible again
 
 ***
 
