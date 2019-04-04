@@ -47,7 +47,7 @@
 
 ***
 
-**Presenter**
+**James**
 
 - Login to the local friend requested account
     - Show that the earlier created friends only post is not visible
@@ -60,7 +60,7 @@
 
 **Calvin**
 - Talk about how remote posts are on our home page
-- Maybe make sure some of the remote posts have comments
+- Add a comment to one of remote Peter's posts, show that the comment shows up on the home feed
 
 
 
