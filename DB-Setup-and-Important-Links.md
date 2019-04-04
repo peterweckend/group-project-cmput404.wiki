@@ -17,6 +17,8 @@ username group1, password group1
 
 username group9, password group9
 
+username local, password local
+
 
 ***
 ***
