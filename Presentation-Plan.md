@@ -21,7 +21,6 @@
 - Login, view a list of public posts
     - Currently pulls 25 public posts from each connected server
     - Then displays them along with all saved public posts
-    - Maybe make sure some of the foreign posts have comments
 
 ***
 
@@ -31,7 +30,7 @@
     - if view profile has more details could potentially show it, could still show it being empty too
 
 - Create a post
-    - Fill in fields, select "all friends", upload an image
+    - Fill in fields, select "all friends", upload an image, put friends only in the title
 
 - Comment on the same post you just made
 
@@ -59,8 +58,15 @@
 
 ***
 
-**Presenter**
+**Calvin**
+- Talk about how remote posts are on our home page
+- Maybe make sure some of the remote posts have comments
 
+
+
+
+***
+ 
 ## Boring API stuff we need to flex
 - Show off API endpoints in the browser (note: We can't use browser to show off API since we need X-User header and auth. Postman would be way better to use since we can prepare the api requests ahead of time. I could plug my laptop into the HDMI?)
     - Show off how they support pagination, pages and sizes
