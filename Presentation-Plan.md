@@ -30,7 +30,7 @@
 - Create a post
     - Fill in fields, select "all friends", upload an image
 
-- Comment on a post
+- Comment on the same post you just made
 
 - Note the post on the homepage, as well as profile page
     - Click the enlarge button on the image, CSS magic
