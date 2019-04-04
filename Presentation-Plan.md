@@ -60,6 +60,9 @@
 
 **Calvin**
 - Talk about how remote posts are on our home page
+    - create a remote post
+    - comment on the remote post remotely
+    - refresh connectify to see it
 - Add a comment to one of remote Peter's posts, show that the comment shows up on the home feed
 
 
