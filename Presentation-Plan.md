@@ -4,6 +4,9 @@
 - Maybe even make sure lots of the accounts have lots posts and connected friendships
 - This way if we show off unfriending the posts should disappear 
 
+- logged into social.hydrated.app ahead of time
+- a peter account
+
 # UI Stuff
 
 ***
