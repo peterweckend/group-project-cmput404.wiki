@@ -10,6 +10,8 @@
 
 **Ben**
 
+- Introduction, names, what our app is, what our app uses
+
 - Create an account (make sure to fill out all fields)
     - Have someone authenticate/approve the account
 
