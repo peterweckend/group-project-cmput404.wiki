@@ -645,6 +645,21 @@ and returns this on fail
 ```
 
 ***
+#### URL: http://service/friendrequest/processRequest
+**Accepted Methods:** POST
+
+**Description**: This endpoint is used internally by the web app to process accepting or denying friend requests. This allows all the logic to be performed in the API endpoint.
+
+```
+{
+	"query":"processrequest",
+        "action": "ACCEPT",              # either "ACCEPT" or "DENY"
+	"IdOfFriendToAddOrDeny": "de305d54-75b4-431b-adb2-eb6b9e637281",
+	"IdOfLoggedInUser": "ce254d54-45b4-031a-bd24-426b9e633a42"
+}
+```
+
+***
 
 ### API Information 
 * API Spec: https://raw.githubusercontent.com/peterweckend/group-project-cmput404/master/example-article.json
