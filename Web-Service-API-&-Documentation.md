@@ -234,6 +234,8 @@ Aside from the above notes, we have not deviated from the provided API spec in o
     }
 }
 ```
+
+***
 #### URL: http://service/posts/{post_id}/comments
 **Accepted Methods:** GET
 
@@ -462,7 +464,7 @@ Post accepts a list of user ID's and returns the list with non-friends removed
 #### URL: http://service/posts/{post_id}/comments
 **Accepted Methods:** GET, POST
 
-**Description**:  Returns a list of the comments in a post. Currently, the user does not need to be authenticated, but the post must be public otherwise a Not Authorized exception will be raised. GET returns information in the following format
+**Description**:  Returns a list of the comments in a post. GET returns information in the following format
 ```
 {
     "query": "comments",
@@ -675,7 +677,7 @@ and returns this on fail
 
 ***
 
-### API Information 
+### API Useful Links (for internal use) 
 * API Spec: https://raw.githubusercontent.com/peterweckend/group-project-cmput404/master/example-article.json
 * Examples of setting up API viewsets: https://www.django-rest-framework.org/api-guide/viewsets/#api-reference
 * Router information (the Simple Router table is very helpful): https://www.django-rest-framework.org/api-guide/routers/
