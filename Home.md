@@ -1,6 +1,10 @@
 # Project: Django Web App Semester Group Project - Distributed Social Networking
 
 ### Video: https://youtu.be/thaDP-9Qz3g
+**Video References**
+- Modern Macbook Laptop Computer Green Screen Pond5 Free Preview
+- [ FREE USE ] - Ikson - Sunkissed [ Vlog Music, Piano Beat ] [No Copyright Sound]
+-- License: https://iksonmusic.wordpress.com/
 
 ## Description
    
