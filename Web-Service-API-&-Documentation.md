@@ -1,6 +1,4 @@
-## General Information
-
-### Site Operation Information
+## General API and Connectivity Information
 
 ### Server Connectivity Information 
 
