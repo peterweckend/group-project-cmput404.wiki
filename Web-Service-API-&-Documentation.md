@@ -50,7 +50,7 @@ Aside from the above notes, we have not deviated from the provided API spec in o
             "origin": "/posts/4173e290-7541-4db1-9625-d895ce722720",
             "description": "",
             "contentType": "text/plain",
-            "content": "fsafsafregr",
+            "content": "Content goes here",
             "author": {
                 "id": "http://127.0.0.1:8000/author/ea121d8e-aec3-4e80-a6ed-0c02011bde30",
                 "host": "http://127.0.0.1:8000/",
