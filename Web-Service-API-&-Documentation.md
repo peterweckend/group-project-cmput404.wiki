@@ -632,7 +632,7 @@ and returns this on fail
 }
     
 ```
-
+***
 #### URL: http://service/friendrequest
 **Accepted Methods:** POST
 
@@ -664,7 +664,7 @@ and returns this on fail
 #### URL: http://service/friendrequest/processRequest
 **Accepted Methods:** POST
 
-**Description**: This endpoint is used internally by the web app to process accepting or denying friend requests. This allows all the logic to be performed in the API endpoint. This endpoint would not be made public and would not be publicly accessible, but we are showing it for grading purposes.
+**Description**: This endpoint is used internally by the web app to process accepting or denying friend requests and is called using AJAX when the user clicks an accept/deny button on the friend page. This allows all the logic to be performed in the API endpoint. This endpoint requires authentication. This endpoint would not be made public and would not be publicly accessible, but we are showing it for grading purposes.
 
 ```
 {
