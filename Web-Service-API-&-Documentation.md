@@ -10,7 +10,7 @@ https://young-plains-33934.herokuapp.com
 
 We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. 
 
-URLs of the format `http://service/author/*` require basic authentication currently.
+All API endpoints require basic authentication.
 
 For example, group 1 provided us with the username "https://connectifyapp.herokuapp.com/" and the password "1". So in our database we have an entry for the host https://social.hydrated.app/api with the previously mentioned username and password. 
 
@@ -23,7 +23,7 @@ This means when other servers want to access our API, we would create a username
 
 We use the value of this custom header on queries that require information about the querying author. For example, `http://service/author/posts` returns posts visible to the authenticated author. Groups sending requests to this endpoint should use the X-User and basic authentication using the username/password given to them by us. When receiving this query, we check for the X-User header, fetch the author information, and return the appropriate results. As a last ditch backup, if an X-User header is not provided, we will use the provided username/password in the request's basic authentication and will return posts visible to the author whose username was provided. 
 
-Group 1 uses this X-User convention as well.
+Groups we are connected to are expected to use this X-User convention as well.
 
 ### Misc. Notes
 Currently, for remote server posts, our home feed page fetches and displays a limit of 25 posts per remote server currently. There is no limitation on local posts displayed and fetched by our home feed page. 
