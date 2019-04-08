@@ -636,6 +636,7 @@ and returns this on fail
 
 ```
 # to make a friend request, POST to http://service/friendrequest
+# returns 200 OK 
 
 {
 	"query":"friendrequest",
