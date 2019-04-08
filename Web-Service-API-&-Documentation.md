@@ -7,6 +7,7 @@ Currently, we allow connectivity with the following apps:
 2. https://connectify-cl.herokuapp.com (our second instance)
 3. https://frandzone.herokuapp.com
 4. https://young-plains-33934.herokuapp.com
+5. https://newpee.herokuapp.com
 
 We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. 
 
