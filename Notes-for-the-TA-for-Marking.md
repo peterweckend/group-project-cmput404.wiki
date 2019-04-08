@@ -1,7 +1,5 @@
 ## Setup for TA tomorrow
-(username/password)    
-
-
+- username/password    
 - TAUser friends: connecitfy/connectify, ben/ben
 - james/james is friends with ben/ben but not TAUser, so you can test FOAF with those accounts
 
