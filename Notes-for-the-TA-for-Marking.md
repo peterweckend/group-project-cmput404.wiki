@@ -9,6 +9,7 @@
 - Our AJAX functionality allows you to accept/deny friend requests and update the UI without needing to refresh the page. They do this by calling an additional internal API endpoint we created with AJAX. We have discovered that a small subset of browsers (particularly those with anti-script/anti-tracker browser extensions, ex: privacy badger) seem to have issues with CORS while using our friend request AJAX buttons, and you might need to disable some of your anti-script/anti-tracker browser extensions if you're using any.
     - if that *still* doesn't work, then just add the requesting friend manually (ie here: https://connectifyapp.herokuapp.com/addFriend/), either by username if it is a connectify user, or by UUID if it is a foreign user, making sure to check the "Add a remote author" checkbox. This will allow you to accept friend requests.
 
+### More information about connectivity with other groups [here.](https://github.com/peterweckend/group-project-cmput404/wiki/Web-Service-API-&-Documentation)
 
 ## Notes for us to do before the submission deadline
 - A few public posts with pics
