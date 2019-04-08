@@ -19,3 +19,9 @@
 - Flex the UI, how it adheres to some CMPUT 302 principles (even though me/james had nothing to do with it LOL)
 - Show the API and how it can be used to retrieve data if you have proper permissions
 - Could even show a postman screen too just for extra flex
+
+
+## References
+- Modern Macbook Laptop Computer Green Screen Pond5 Free Preview
+- [ FREE USE ] - Ikson - Sunkissed [ Vlog Music, Piano Beat ] [No Copyright Sound]
+-- License: https://iksonmusic.wordpress.com/
