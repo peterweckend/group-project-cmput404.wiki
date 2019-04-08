@@ -605,7 +605,7 @@ and returns this on fail
 #### URL: http://service/author/{author_id}/friends/{author_id2}
 **Accepted Methods:** GET
 
-**Description**:  returns information about the friendship between two authors and will say if they are friends or not
+**Description**:  Returns information about the friendship between two authors and will say if they are friends or not
 
 ```
 
@@ -618,6 +618,15 @@ and returns this on fail
     ]
 }
 
+{
+    "friends": false,
+    "query": "friends",
+    "authors": [
+        "https://connectifyapp.herokuapp.com/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+        "https://connectifyapp.herokuapp.com/author/gf305d54-75b4-431b-adb2-eb6b9e546069"
+    ]
+}
+    
 ```
 
 #### URL: http://service/friendrequest
