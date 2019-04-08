@@ -1,13 +1,13 @@
 ## Setup for TA tomorrow
-- username/password    
+- format: username/password    
 - TAUser friends: connecitfy/connectify, ben/ben
 - james/james is friends with ben/ben but not TAUser, so you can test FOAF with those accounts
 
 ## Known issues related to compatibility
 - Its possible that after we populate our website with sample data for you to easily check privacy requirements that our connected groups will spam us with github stream posts
     - in this scenario just scroll down to the bottom of the page to see your nice example posts, or create your own that will appear at the top of the stream
-- If the friend request AJAX buttons don't work, it is because a small group of browsers don't have CORS enabled, and you might need to disable some of your anti-script/anti-tracker browser extensions
-    - if that *still* doesn't work, then just add the requesting friend manually, either by username if it is a connectify user, or by UUID if it is a foreign user
+- Our AJAX functionality allows you to accept/deny friend requests and update the UI without needing to refresh the page. They do this by calling an additional internal API endpoint we created with AJAX. We have discovered that a small subset of browsers (particularly those with anti-script/anti-tracker browser extensions, ex: privacy badger) seem to have issues with CORS while using our friend request AJAX buttons, and you might need to disable some of your anti-script/anti-tracker browser extensions if you're using any.
+    - if that *still* doesn't work, then just add the requesting friend manually (ie here: https://connectifyapp.herokuapp.com/addFriend/), either by username if it is a connectify user, or by UUID if it is a foreign user, making sure to check the "Add a remote author" checkbox. This will allow you to accept friend requests.
 
 
 ## Notes for us to do before the submission deadline
