@@ -1,6 +1,6 @@
 ## Setup for TA
 - _format: username/password_ 
-- **Account for TA**: tauser/tauser (this user also has access to the admin panel)
+- **Account for TA**: tauser/tauser (this user also has access to the admin panel). This account's credentials can also be used in basic auth for API requests.
 - **TAUser's friends**: connecitfy/connectify, ben/ben
 - **FOAF**: james/james is friends with ben/ben but not TAUser, so you can test FOAF with those accounts
 
