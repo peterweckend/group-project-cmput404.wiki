@@ -1,4 +1,7 @@
-# Project: Distributed Social Networking
+# Project: Django Web App Semester Group Project - Distributed Social Networking
+
+### Video: https://youtu.be/thaDP-9Qz3g
+
 ## Description
    
    The web is fundamentally interconnected and peer to peer. There's
