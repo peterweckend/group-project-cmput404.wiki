@@ -13,6 +13,7 @@ heroku run python backend/project404_t8/manage.py createsuperuser -a connectifya
 * https://social.hydrated.app/api  |  https://connectifyapp.herokuapp.com/  |  1
 * https://connectify-cl.herokuapp.com | connectify | connectify
 * https://young-plains-33934.herokuapp.com/api | Prince123 | ualberta123
+* https://newpee.herokuapp.com/api | connectify1 | group8pass
 
 ## Create the following new users from the sign up page:
 username group1, password group1
