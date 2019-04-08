@@ -1,8 +1,13 @@
-## Setup for TA tomorrow
+## Setup for TA
 - _format: username/password_ 
-- **Account for TA**: tauser/tauser   
+- **Account for TA**: tauser/tauser (this user also has access to the admin panel)
 - **TAUser's friends**: connecitfy/connectify, ben/ben
 - **FOAF**: james/james is friends with ben/ben but not TAUser, so you can test FOAF with those accounts
+
+## Misc. Information
+- Unit tests: We run our unit tests by calling `python project404_t8/manage.py test API` from `pathToRepo/group-project-cmput404/backend`. Unit tests are located [here.](https://github.com/peterweckend/group-project-cmput404/blob/master/backend/project404_t8/API/tests.py)
+    - Additionally, you can see our travis build output (which automatically runs unit tests) [here.](https://travis-ci.com/peterweckend/group-project-cmput404)
+
 
 ## Known issues related to compatibility
 - Its possible that after we populate our website with sample data for you to easily check privacy requirements that our connected groups will spam us with github stream posts
