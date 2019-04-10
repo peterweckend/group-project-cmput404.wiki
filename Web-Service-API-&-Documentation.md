@@ -6,7 +6,8 @@ Currently, we allow connectivity with the following apps:
 1. https://social.hydrated.app/api
 2. https://connectify-cl.herokuapp.com (our second instance)
 3. https://frandzone.herokuapp.com
-4. https://newpee.herokuapp.com
+
+NOTE: We added several new servers (ex: https://young-plains-33934.herokuapp.com, https://newpee.herokuapp.com) but it appears they are overloading our server with requests and causing our app to crash so we are no longer attempting to contact them in the hopes of keeping our server functioning.
 
 We have database Server Model entries for each other group we connect with, as well as a Server Model for our own group. Each entry contains the username and password we use for authentication when we send out requests. 
 
